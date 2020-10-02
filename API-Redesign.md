@@ -1,4 +1,4 @@
-# API Redesign Proposal
+## API Redesign
 
 This document contains proposal for redesign of current GoVPP API/implementation that addresses various limitations and should provide more consistent and robust API.
 
